@@ -16,7 +16,6 @@ if [ ! -f "$FILE" ]; then
   exit 1
 fi
 
-CARD="        <article class=\"card\">\n          <h3>${TITLE}</h3>\n          <p>${DESCRIPTION}</p>\n        </article>"
 
 sed -i "/PROJECTS:END/i\\
         <article class=\"card\">\\
